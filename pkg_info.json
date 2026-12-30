@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Mdomestica.UCSC.monDom5_1.4.2.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Mdomestica.UCSC.monDom5",
+  "source_ver": "src/contrib/BSgenome.Mdomestica.UCSC.monDom5_1.4.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Mdomestica.UCSC.monDom5_1.4.2.tar.gz",
+  "version": "1.4.2"
+}
